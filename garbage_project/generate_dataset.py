@@ -9,7 +9,7 @@
     test_hard 是带复杂合成背景的压力测试集，也不是真实场景测试。
 
 可复现性：
-    Python random 与 NumPy 使用两个相互独立的随机数种子（seed 与 seed+1000）。
+    Python random 与 NumPy 使用两个相互独立的随机数种子（seed 派生，NumPy 使用 seed+5000）。
     每个 split 在生成前会清理旧目录，避免旧文件残留导致样本数量不准确。
 """
 

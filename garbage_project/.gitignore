@@ -1,36 +1,28 @@
 # Python
 __pycache__/
 *.py[cod]
-*.egg-info/
-.ipynb_checkpoints/
 
 # 虚拟环境
 .venv/
 venv/
-env/
-ENV/
 
 # IDE
 .idea/
 .vscode/
 
-# 数据集：图片由 generate_dataset.py 生成，默认不提交
+# 数据集：由 generate_dataset.py 生成，不提交
 dataset/
 dataset_smoke/
-data/
 
-# 模型文件：训练后生成，体积较大
+# 模型文件：训练后生成，不提交
 models/
 models_smoke/
 *.joblib
-*.keras
-*.h5
 *.npz
 
-# 训练输出与缓存
+# 训练输出
 output/
 output_smoke/
-*.log
 
 # 系统文件
 .DS_Store
