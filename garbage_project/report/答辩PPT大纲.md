@@ -49,7 +49,7 @@
 
 ```
 生成虚拟数据 → 提取特征 → 训练集拟合标准化 → 训练两个模型
-→ 测试集评估 → 保存模型与指标 → Streamlit 上传识别
+→ 测试集评估 → 保存模型与指标 → Gradio 上传识别
 ```
 
 - 文件：`generate_dataset.py`、`features.py`、`train_models.py`、`app.py`
@@ -114,7 +114,7 @@
 
 ## 第 9 页 系统演示（约 45 秒）
 
-- 启动：`streamlit run app.py`
+- 启动：`python app.py`
 - 上传 JPG/PNG → 选择 SVM 或随机森林 → 显示预测类别、置信度和四类概率
 - 根据预测类别显示投放建议
 - 模型文件缺失、图片损坏时给出明确提示

@@ -1,6 +1,6 @@
 # 基于机器学习的垃圾分类识别与投放提示系统
 
-课程设计项目：使用 HSV 颜色直方图与简化 HOG 特征，训练 SVM 和随机森林两种传统机器学习模型，并通过 Streamlit 页面完成图片上传识别与投放提示。
+课程设计项目：使用 HSV 颜色直方图与简化 HOG 特征，训练 SVM 和随机森林两种传统机器学习模型，并通过 Gradio 页面完成图片上传识别与投放提示。
 
 | 项目 | 内容 |
 |---|---|
@@ -46,7 +46,7 @@ Pillow
 scikit-learn
 matplotlib
 joblib
-streamlit
+gradio
 ```
 
 安装：
@@ -100,10 +100,10 @@ python train_models.py --seed 42
 ### 3.4 启动演示界面
 
 ```powershell
-streamlit run app.py
+python app.py
 ```
 
-浏览器打开后上传 JPG/PNG 图片，选择 SVM 或随机森林，即可看到预测类别、置信度、四类概率和投放建议。
+Gradio 是一个普通 Python 程序，启动后浏览器会打开 `http://127.0.0.1:7860`。上传 JPG/PNG 图片，选择 SVM 或随机森林，即可看到预测类别、置信度、四类概率和投放建议。
 
 ---
 
@@ -114,7 +114,7 @@ garbage_project/
   generate_dataset.py     # 虚拟数据生成
   features.py             # HSV 直方图 + 简化 HOG 特征
   train_models.py         # SVM / 随机森林训练与评估
-  app.py                  # Streamlit 上传识别页面
+  app.py                  # Gradio 上传识别页面
   requirements.txt
   README.md
   .gitignore
@@ -237,7 +237,7 @@ garbage_project/
 **Q1：运行训练脚本提示找不到数据目录？**  
 先运行 `python generate_dataset.py --seed 42`。
 
-**Q2：Streamlit 页面提示未找到模型？**  
+**Q2：Gradio 页面提示未找到模型？**  
 先运行 `python train_models.py --seed 42`，确认 `models/` 下存在 `svm.joblib`、`random_forest.joblib` 和 `scaler.joblib`。
 
 **Q3：第一次运行太慢？**  
